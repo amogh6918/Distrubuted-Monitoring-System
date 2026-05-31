@@ -228,3 +228,5 @@ agents.
 | Gson        | 2.10.1  | Java ↔ JSON serialisation         |
 | SQLite JDBC | 3.45.1  | Embedded database (no install)    |
 | SLF4J Simple| 2.0.9   | Logging (required by OSHI)        |
+#   D i s t r u b u t e d - M o n i t o r i n g - S y s t e m  
+ 
